@@ -15,7 +15,7 @@ next-link: ./5-2-the-uniform-distribution.html
 ## Assignment
 
 - All **vocabulary** (see [Key Terms](https://openstax.org/books/statistics/pages/1-key-terms) for definitions)
-- [5.1 Practice](https://openstax.org/books/statistics/pages/5-homework){: target="_blank"} 1–15
+- [5.1 Practice](https://openstax.org/books/statistics/pages/5-practice){: target="_blank"} 1–15
 - [Khan Academy: Probability in density curves](https://www.khanacademy.org/math/statistics-probability/random-variables-stats-library/random-variables-continuous/e/probability-density-curves){: target="blank"}
 - Read the next section in the book
 
