@@ -14,8 +14,8 @@ next-link: ./3-2-translations.html
 - One **vocabulary**{: .envision-vocab-purple} definition
 - Option 1: **p111**{: .envision-hw-blue} 11--23, 26--35 (23 problems, [PDF link](./pdf/aga_gm_0301_pps.pdf){: target="\_blank"})
 - Option 2: **IXL**{: .ixl} (SmartScore ≥70 on each)
-    - [Reflections: graph the image](https://www.ixl.com/math/geometry/reflections-graph-the-image){: target="\_blank"}
-    - [Reflections: find the coordinates](https://www.ixl.com/math/geometry/reflections-find-the-coordinates){: target="\_blank"}
+  - [Reflections: graph the image](https://www.ixl.com/math/geometry/reflections-graph-the-image){: target="\_blank"}
+  - [Reflections: find the coordinates](https://www.ixl.com/math/geometry/reflections-find-the-coordinates){: target="\_blank"}
 
 ---
 
@@ -58,6 +58,21 @@ There are three special lines of reflection that have simple rules, making them 
 >
 > **Figure 3.1.2** A point reflected over $y=x$ results the coordinates being switched.
 {: .figure}
+
+## Notation
+
+The shorthand for writing a reflection rule is
+
+$$\begin{align}
+R_\text{Line}(\text{Points}) = (\text{New Points})
+\end{align}$$
+
+So, a reflection over the $x$-axis looks like this.
+
+$$\begin{align}
+R_{x=0}(x,y) = (-x,y)
+\end{align}$$
+
 
 ## Determining the Line of Reflection
 
