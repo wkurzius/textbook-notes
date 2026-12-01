@@ -67,12 +67,17 @@ $$\begin{align}
 R_\text{Line}(\text{Points}) = (\text{New Points})
 \end{align}$$
 
-So, a reflection over the $x$-axis looks like this.
+So, a reflection over the $x$-axis looks like this ...
 
 $$\begin{align}
 R_{x=0}(x,y) = (-x,y)
 \end{align}$$
 
+While reflecting over the line $y=x$ like this ...
+
+$$\begin{align}
+R_{y=x}(x,y) = (y,x)
+\end{align}$$
 
 ## Determining the Line of Reflection
 
