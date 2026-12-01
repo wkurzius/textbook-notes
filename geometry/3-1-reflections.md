@@ -41,7 +41,7 @@ Those two properties make the line of reflection a **perpendicular bisector** be
 
 ## Determining the Reflected Point
 
-Usually, drawing is your best bet. For now, we'll only worry about reflecting over horizontal and vertical lines. Mark your points on a graph paper, draw the line, and then use the grid to determine where the reflected point will end up. Remember that $y=c$ means a horizontal line and $x=c$ is a vertical line.
+For now, we'll only worry about reflecting over horizontal and vertical lines, as well as the line $y=x$ (more on that below). To find the reflected point, mark your points on a graph paper, draw the line, and then use the grid to determine where the reflected point will end up. Remember that $y=c$ means a horizontal line and $x=c$ is a vertical line.
 
 ### Special Cases
 
