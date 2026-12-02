@@ -15,7 +15,7 @@ next-link: ./6-1-the-standard-normal-distribution.html
 ## Assignment
 
 - All **vocabulary** (see [Key Terms](https://openstax.org/books/statistics/pages/1-key-terms) for definitions)
-- [5.2 Homework](https://openstax.org/books/statistics/pages/5-homework#fs-idp64788688){: target="_blank"} 74–85
+- [5.2 Homework](https://openstax.org/books/statistics/pages/5-homework#fs-idp64788688){: target="_blank"} 74–85 odds
 - Read the next section in the book
 
 ---
