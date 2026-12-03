@@ -41,17 +41,43 @@ Those two properties make the line of reflection a **perpendicular bisector** be
 
 ## Determining the Reflected Point
 
-For now, we'll only worry about reflecting over horizontal and vertical lines, as well as the line $y=x$ (more on that below). To find the reflected point, mark your points on a graph paper, draw the line, and then use the grid to determine where the reflected point will end up. Remember that $y=c$ means a horizontal line and $x=c$ is a vertical line.
+For now, we'll only worry about reflecting over horizontal and vertical lines, as well as the line $y=x$ (more on that below). In general, you can find the reflected point by marking your points on a graph paper, draw the line of reflection, and then use the grid to determine where the reflected point will end up.
 
-### Special Cases
+### Horizontal Lines of Reflection
 
-There are three special lines of reflection that have simple rules, making them helpful if you remember them.
+Horizontal lines of reflection come in the form $y=c$, where $c$ is some constant. For example, $y=7$. When a point reflects over a horizontal line, it will move only reflect vertically. That means your $x$-coordinate stays the same. For the $y$-coordinate, you need the distance from the line of reflection, and then you only need to mirror that on the other side.
 
-1. $y$-axis. Just a vertical line at $0$, so any point $(x,y)$ will reflect to $(-x,y)$.
+So, if we have the line $y=7$ and the point $(2,3)$ we only need to find the vertical distance between the two. Our point is $4$ units below the line, so the reflected point will be $4$ units above.
 
-2. $x$-axis. A horizontal line at $0$. The point $(x,y)$ will reflect to $(x,-y)$.
+$$\begin{align}
+R_{y=7}(2,3)=(2,11)
+\end{align}$$
 
-3. $y=x$. The $45^\circ$ diagonal cutting the coordinate plane in half. Here your points reverse, so $(x,y)$ becomes $(y,x)$.
+### Vertical Lines of Reflection
+
+These operate similar to horizontal ones, except that our reflection will be horizontal instead, and the lines appear as $x=c$.
+
+For example, if we have a line $x=-2$ and the point $(0,3)$, our point is $2$ units to the right of the line, so the reflection will be $2$ units to the left.
+
+$$\begin{align}
+R_{x=-2}(0,3)=(-4,3)
+\end{align}$$
+
+### The Diagonals
+
+There are two special lines of reflection that have simple rules, making them helpful if you remember them.
+
+1. $y=x$. The $45^\circ$ *postiive* diagonal cutting the coordinate plane in half. Here your points reverse, so $(x,y)$ becomes $(y,x)$.
+
+  $$\begin{align}
+  R_{y=x}(x,y) = (y,x)
+  \end{align}$$
+  
+2. $y=-x$. The $45^\circ$ *negative* diagonal cutting the coordinate plane in half. Here your points reverse and flip their sign, so $(x,y)$ becomes $(-y,-x)$.
+
+  $$\begin{align}
+  R_{y=-x}(x,y) = (-y,-x)
+  \end{align}$$
 
 <!-- prettier-ignore -->
 > ![y=x reflection](./img/3-1-y-x-reflect.png){: width=""}
@@ -59,29 +85,9 @@ There are three special lines of reflection that have simple rules, making them 
 > **Figure 3.1.2** A point reflected over $y=x$ results the coordinates being switched.
 {: .figure}
 
-## Notation
-
-The shorthand for writing a reflection rule is
-
-$$\begin{align}
-R_\text{Line}(\text{Points}) = (\text{New Points})
-\end{align}$$
-
-So, a reflection over the $x$-axis looks like this ...
-
-$$\begin{align}
-R_{x=0}(x,y) = (-x,y)
-\end{align}$$
-
-While reflecting over the line $y=x$ like this ...
-
-$$\begin{align}
-R_{y=x}(x,y) = (y,x)
-\end{align}$$
-
 ## Determining the Line of Reflection
 
-Also referred to as the **reflection rule**, this can be determined given two points, or figures, that are reflections of each other. And when a rule is asked for, what they really mean is they want the equation for the line of reflection. Remember to use point-slope form.
+Sometimes referred to as the **reflection rule**, this can be determined given two points, or figures, that are reflections of each other. And when a rule is asked for, what they really mean is they want the equation for the line of reflection.
 
 ### Example: Write the Rule
 {: .example-head}
@@ -89,8 +95,8 @@ Also referred to as the **reflection rule**, this can be determined given two po
 What is the reflection rule that maps the triangle and its image?
 
 $$\begin{align}
-& K(3,8) &&\quad L(5,12) &&\quad M(4,6) \\
-& K'(-8,-3) &&\quad L'(-12,-5) &&\quad M'(-6,4)
+& K(1,0) &&\quad L(-5,2) &&\quad M(4,-4) \\
+& K'(-9,0) &&\quad L'(-3,2) &&\quad M'(-12,-4)
 \end{align}$$
 
 **SOLUTION** Drawing a picture will always help, but so will just focusing on a single point. We need an equation for the line of reflection, meaning all we need is a point and a slope. Let's use $K$ and its reflection $K'$.
