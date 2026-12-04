@@ -43,7 +43,7 @@ sta-h: '[**Prob. & Stats**](./prob-and-stats/)<br>
 sta-1: "**T**{: .day}Quiz (4.1, 4.2, 5.1, 5.2)"
 sta-2: "**R**{: .day}[6.1 The Standard Normal Distribution](./prob-and-stats/6-1-the-standard-normal-distribution.html)"
 sta-3: ""
-sta-x: "Dec. 8"
+sta-x: "Jan. 6"
 ---
 
 | Course Links   | This Week's Schedule                               | Next Exam      |
