@@ -4,13 +4,6 @@ subtitle: 2026–2027
 layout: course-index
 ---
 
-<h2>Course Schedule</h2>
-
-- Table of Contents
-  {:toc}
-
----
-
 ## Marking Period 1
 
 ### Chapter 1 Quiz, Sep. 28

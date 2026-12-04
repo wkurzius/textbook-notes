@@ -4,13 +4,6 @@ subtitle: 2026–2027
 layout: course-index
 ---
 
-<h2>Course Schedule</h2>
-
-- Table of Contents
-{:toc}
-
----
-
 ## Marking Period 1
 
 ### Quiz 1, Sep. 21
@@ -68,7 +61,7 @@ layout: course-index
 
 ## Marking Period 2
 
-### Quiz 4, Dec. 9
+### Quiz 4, Dec. 11
 
 - [2.7 While Loops](./2-7-while-loops.md)
 - [2.8 For Loops](./2-8-for-loops.md)
@@ -80,14 +73,14 @@ layout: course-index
 [Unit 2 Part B](https://apclassroom.collegeboard.org/8/assignments?status=assigned&type=ppc){: target="_blank"}
 {: .progress-check}
 
-### Quiz 5, Dec. 23
+### Quiz 5, Jan. 7
 
 - [3.1 Abstraction and Program Design](./3-1-abstraction-and-program-design.md)
 - [3.2 Impact of Program Design](./3-2-impact-of-program-design.md)
 - [3.3 Anatomy of a Java Class](./3-3-anatomy-of-a-java-class.md)
 - [3.4 Writing Constructors](./3-4-writing-constructors.md)
 
-### MP2 Exam, Jan. 26
+### MP2 Exam, Feb. 1
 
 - [3.5 Methods: How to Write Them](./3-5-methods-how-to-write-them.md)
 - [3.6 Methods: Passing and Returning References of an Object](./3-6-methods-passing-and-returning-references-of-an-object.md)
@@ -109,7 +102,7 @@ layout: course-index
 
 ## Marking Period 3
 
-### Quiz 6, Feb. 19
+### Quiz 6, Feb. xx
 
 - [4.1 Ethical and Social Issues Around Data Collection](./4-1-ethical-and-social-issues-around-data-collection.md)
 - [4.2 Data Sets](./4-2-data-sets.md)
@@ -120,7 +113,7 @@ layout: course-index
 [Unit 4 Part A](https://apclassroom.collegeboard.org/8/assignments?status=assigned&type=ppc){: target="_blank"}
 {: .progress-check}
 
-### Quiz 7, Mar. 12
+### Quiz 7, Mar. xx
 
 - [4.6 Using Text Files](./4-6-using-text-files.md)
 - [4.7 Wrapper Classes: Integer and Double](./4-7-wrapper-classes-integer-and-double.md)
@@ -131,7 +124,7 @@ layout: course-index
 [Unit 4 Part B](https://apclassroom.collegeboard.org/8/assignments?status=assigned&type=ppc){: target="_blank"}
 {: .progress-check}
 
-### MP3 Exam 8, Apr. 13
+### MP3 Exam 8, Apr. xx
 
 - [4.11 2D Array Creation and Access](./4-11-2d-array-creation-and-access.md)
 - [4.12 2D Array Traversals: Nested Loops](./4-12-2d-array-traversals-nested-loops.md)
