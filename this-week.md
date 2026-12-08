@@ -1,33 +1,32 @@
 ---
-title: "This Week (Nov. 30–Dec. 4)"
+title: "This Week (Dec. 7–11)"
 layout: this-week
 
 cal-h: '[**AP Calculus AB**](./ap-calculus/)<br>
     [<i class="fa-solid fa-file-lines"></i>](./ap-calculus/ap-calc-syllabus.html)
     [<i class="fa-solid fa-clock-rotate-left"></i>](./ap-calculus/)'
-cal-1: "**M**{: .day}[2.7 Related Rates](./ap-calculus/2-7-related-rates.html)"
-cal-2: "**W**{: .day}[3.7 Linear Approximation and Differentials](./ap-calculus/3-7-linear-approximation-and-differentials.html)"
-cal-3: "**F**{: .day}[7.7 Indeterminate Forms and L'Hôpital's Rule](./ap-calculus/7-7-indeterminate-forms-and-lhopitals-rule.html)"
-cal-x: "Dec. 8"
+cal-1: "**T**{: .day}Quiz (2.5–2.7, 3.7, 7.7)"
+cal-2: "**R**{: .day}[3.1 Extrema on an Interval](./ap-calculus/3-1-extrema-on-an-interval.html)"
+cal-3: ""
+cal-x: "Jan. 6"
 
 csa-h: '[**AP Comp Sci A**](./ap-comp-sci-a/)<br>
     [<i class="fa-solid fa-file-lines"></i>](./ap-comp-sci-a/ap-csa-syllabus.html)
     [<i class="fa-solid fa-clock-rotate-left"></i>](./ap-comp-sci-a/)
     [<i class="fa-solid fa-globe"></i>](https://runestone.academy/ns/books/published/manvillehighschool_csawesome2_2627/csawesome2.html){: target="_blank"}'
-csa-1: "**T**{: .day}[2.10 Implementing String Algorithms
-](./ap-comp-sci-a/2-10-implementing-string-algorithms.html)"
-csa-2: "**R**{: .day}[2.11 Nested Iteration](./ap-comp-sci-a/2-11-nested-iteration.html)"
-csa-3: ""
-csa-x: "Dec. 9"
+csa-1: "**M**{: .day}[2.12 Informal Runtime Analysis of Loops](./ap-comp-sci-a/2-12-informal-runtime-analysis-of-loops.html)"
+csa-2: "**W**{: .day}Progress Check/Review"
+csa-3: "**F**{: .day}Quiz (2.7–2.12)"
+csa-x: "Jan. 7"
 
 geo-h: '[**Geometry**](./geometry/)<br>
     [<i class="fa-solid fa-file-lines"></i>](./geometry/geometry-syllabus.html)
     [<i class="fa-solid fa-clock-rotate-left"></i>](./geometry/)
     [<i class="fa-solid fa-globe"></i>](https://login.classlink.com/my/manville){: target="_blank"}'
-geo-1: "**T**{: .day}[3.1 Reflections](./geometry/3-1-reflections.html)"
-geo-2: "**R**{: .day}3.1 Review"
-geo-3: ""
-geo-x: "Dec. 9"
+geo-1: "**M**{: .day}Review"
+geo-2: "**W**{: .day}Quiz (2.3, 2.4, 3.1)"
+geo-3: "**F**{: .day}[3.2 Translations](./geometry/3-2-translations.html)"
+geo-x: "Jan. 7"
 
 pro-h: '**Intro to Programming**<br>
     [<i class="fa-solid fa-file-lines"></i>](./intro-to-programming/intro-to-programming-syllabus.html)
@@ -41,10 +40,10 @@ sta-h: '[**Prob. & Stats**](./prob-and-stats/)<br>
     [<i class="fa-solid fa-file-lines"></i>](./prob-and-stats/prob-and-stats-syllabus.html)
     [<i class="fa-solid fa-clock-rotate-left"></i>](./prob-and-stats/)
     [<i class="fa-solid fa-globe"></i>](https://openstax.org/books/statistics/pages/1-introduction){: target="_blank"}'
-sta-1: "**M**{: .day}[5.1 Continuous Probability Functions](./prob-and-stats/5-1-continuous-probability-functions.html)"
-sta-2: "**W**{: .day}[5.2 The Uniform Distribution](./prob-and-stats/5-2-the-uniform-distribution.html)"
-sta-3: "**F**{: .day}5 Review"
-sta-x: "Dec. 8"
+sta-1: "**T**{: .day}Quiz (4.1, 4.2, 5.1, 5.2)"
+sta-2: "**R**{: .day}[6.1 The Standard Normal Distribution](./prob-and-stats/6-1-the-standard-normal-distribution.html)"
+sta-3: ""
+sta-x: "Jan. 6"
 ---
 
 | Course Links   | This Week's Schedule                               | Next Exam      |

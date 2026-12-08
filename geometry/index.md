@@ -4,10 +4,6 @@ subtitle: 2026–2027
 layout: course-index
 ---
 
-<!-- prettier-ignore -->
-> Full online book available through _ClassLink > Savvas EasyBridge_.
-{: .call-out}
-
 ## Marking Period 1
 
 ### Quiz 1, Sep. 25
@@ -32,6 +28,8 @@ layout: course-index
 - [2.1 Parallel Lines](2-1-parallel-lines.md)
 - [2.2 Proving Lines Parallel](2-2-proving-lines-parallel.md)
 
+---
+
 ## Marking Period 2
 
 ### Quiz 4, Dec. 9
@@ -40,50 +38,47 @@ layout: course-index
 - [2.4 Slopes of Parallel and Perpendicular Lines](2-4-slopes-of-parallel-and-perpendicular-lines.md)
 - [3.1 Reflections](3-1-reflections.md)
 
-<!--
+### Quiz 5, Jan. 7
 
-### Quiz 5, Dec. 9
-
-### Quiz 6, Dec. 21
-
-### Quiz 7, Jan. 15
+- [3.2 Translations](3-2-translations.md)
+- [3.3 Rotations](3-3-rotations.md)
+- [3.4 Classification of Rigid Motion](3-4-classification-of-rigid-motions.md)
 
 ### MP2 Exam, Jan. 28
+
+- [3.5 Symmetry](3-5-symmetry.md)
+- [4.1 Congruence](4-1-congruence.md)
+- [4.2 Isosceles and Equilateral Triangles](4-2-isosceles-and-equilateral-triangles.md)
 
 ---
 
 ## Marking Period 3
 
-### Quiz 8, Feb. 11
+### Quiz 6, Feb. 25
 
-### Quiz 9, Feb. 25
+- [4.3 Proving and Applying the SAS and SSS Congruence Criteria](4-3-proving-and-applying-sas-and-sss.md)
+- [4.4 Proving and Applying the ASA and AAS Congruence Criteria](4-4-proving-and-applying-asa-and-aas.md)
+- [4.5 Congruence in Right Triangles](4-5-congruence-in-right-triangles.md)
+- [4.6 Congruence in Overlapping Triangles](4-6-congruence-in-overlapping-triangles.md)
 
-### Quiz 10, Mar. 10
+### Quiz 7, Feb. 25
 
-### Quiz 11, Mar. 24
+- [5.1 Perpendicular and Angle Bisectors](5-1-perpendicular-and-angle-bisectors.md)
+- [5.2 Bisectors in Triangles](5-2-bisectors-in-triangles.md)
+- [5.3 Medians and Altitudes](5-3-medians-and-altitudes.md)
 
 ### MP3 Exam, Apr. 15
+
+- [5.4 Inequalities in One Triangle](5-4-inequalities-in-one-triangle.md)
+- [5.5 Inequalities in Two Triangles](5-5-inequalities-in-two-triangles.md)
+- [6.1 The Polygon Angle-Sum Theorems](6-1-the-polygon-angle-sum-theorems.md)
+
+<!--
 
 ---
 
 ## Marking Period 4
 
-- [3.2 Translations](3-2-translations.md)
-- [3.3 Rotations](3-3-rotations.md)
-- [3.4 Classification of Rigid Motion](3-4-classification-of-rigid-motions.md)
-- [3.5 Symmetry](3-5-symmetry.md)
-- [4.1 Congruence](4-1-congruence.md)
-- [4.2 Isosceles and Equilateral Triangles](4-2-isosceles-and-equilateral-triangles.md)
-- [4.3 Proving and Applying the SAS and SSS Congruence Criteria](4-3-proving-and-applying-sas-and-sss.md)
-- [4.4 Proving and Applying the ASA and AAS Congruence Criteria](4-4-proving-and-applying-asa-and-aas.md)
-- [4.5 Congruence in Right Triangles](4-5-congruence-in-right-triangles.md)
-- [4.6 Congruence in Overlapping Triangles](4-6-congruence-in-overlapping-triangles.md)
-- [5.1 Perpendicular and Angle Bisectors](5-1-perpendicular-and-angle-bisectors.md)
-- [5.2 Bisectors in Triangles](5-2-bisectors-in-triangles.md)
-- [5.3 Medians and Altitudes](5-3-medians-and-altitudes.md)
-- [5.4 Inequalities in One Triangle](5-4-inequalities-in-one-triangle.md)
-- [5.5 Inequalities in Two Triangles](5-5-inequalities-in-two-triangles.md)
-- [6.1 The Polygon Angle-Sum Theorems](6-1-the-polygon-angle-sum-theorems.md)
 - [6.2 Kites and Trapezoids](6-2-kites-and-trapezoids.md)
 - [6.3 Properties of Parallelograms](6-3-properties-of-parallelograms.md)
 - [6.4 Proving a Quadrilateral is a Parallelogram](6-4-proving-a-quadrilateral-is-a-parallelogram.md)

@@ -4,13 +4,6 @@ subtitle: 2026–2027
 layout: course-index
 ---
 
-<h2>Course Schedule</h2>
-
-- Table of Contents
-  {:toc}
-
----
-
 ## Marking Period 1
 
 ### Chapter 1 Quiz, Sep. 28
@@ -53,13 +46,16 @@ layout: course-index
 - [5.1 Continuous Probability Functions](./5-1-continuous-probability-functions.md)
 - [5.2 The Uniform Distribution](./5-2-the-uniform-distribution.md)
 
-<!--
+### Chapter 6 Quiz, Jan. 6
+
 
 - [6.1 The Standard Normal Distribution](./6-1-the-standard-normal-distribution.md)
 - [6.2 Using the Normal Distribution](./6-2-using-the-normal-distribution.md)
+
+### Final Exam, Jan. 27
+
 - [7.1 The Central Limit Theorem for Sample Means (Averages)](./7-1-the-central-limit-theorem-for-sample-means.md)
 - [7.3 Using the Central Limit Theorem](./7-3-using-the-central-limit-theorem.md)
--->
 
 ---
 
