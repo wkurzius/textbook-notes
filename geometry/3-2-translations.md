@@ -20,3 +20,11 @@ next-link: ./3-3-rotations.html
   - [Translations: write the rule](https://www.ixl.com/math/geometry/translations-write-the-rule){: target="_blank"}
 
 ---
+
+Translations are our second **rigid motion** transformation, along with reflections from last section. Translations are simply shifts, so the figure moves along a line to a new position. More specifically each point 
+
+<!-- prettier-ignore -->
+> ![A translation](./img/3-2-translation.png){: width="200"}
+>
+> **Figure 3.2.1** A triangle translated up 2 units and right 1.
+{: .figure}
