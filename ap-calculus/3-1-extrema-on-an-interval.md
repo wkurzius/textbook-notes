@@ -2,7 +2,7 @@
 title: 3.1 Extrema on an Interval
 layout: page
 course: AP Calc
-last-updated: 2025-12-09 08:54:27
+last-updated: 2026-12-10 09:25:13
 prev-link: "./7-7-indeterminate-forms-and-lhopitals-rule.html"
 next-link: ./3-2-rolles-theorem-and-the-mean-value-theorem.html
 ---
@@ -91,6 +91,6 @@ Our absolute minimum is at $(1,-1)$ and the absolute maximum is at $(2,16)$. Don
 $\blacksquare$
 {: .qed}
 
-Did you look at the graph for the example? You should, because there's something strange about the point $(0,0)$: despite it being a critical point, it is neither a relative maximum nor a minimum. Finding relative maxima and minima is something for later, but this is worth pointing out now so you are aware of a possible pitfall.
+Did you look at the graph for the example? You should, because there's something strange about the point $(0,0)$. Despite it being a critical point, it is neither a relative maximum nor a minimum. We'll focus on exactly what that is in the future, but it's worth pointing out that it's not nothing.
 
 [^1]: They are also referred to as local and global.
