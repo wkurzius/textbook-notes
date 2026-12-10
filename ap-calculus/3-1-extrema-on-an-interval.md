@@ -33,7 +33,7 @@ With your knowledge of differentiation, we'll move into applying to analyzing fu
 
 In this section we start looking at the extrema, or absolute minimum and maximum of a function. More specifically, extrema on an interval.
 
-When analyzing functions, intervals are a focus rather than the whole function. This translates to real-life applications since we are normally only concerned about a specific domain of a function. Also, note that the theorem mentions closed intervals. If you picture a linear function on an open interval, whether to infinity in both directions are even as small as $(1,2)$, the line will continue forever, never arriving at a hightest or lowest point.
+When analyzing functions, intervals are a focus rather than the whole function. This translates to real-life applications since we are normally only concerned about a specific domain of a function. Also, note that the theorem mentions closed intervals. If you picture a linear function on an open interval, whether to infinity in both directions are even as small as $(1,2)$, the line will continue forever, never arriving at a highest or lowest point.
 
 With a closed interval in mind, here is the one of the theorems you should know by name.
 

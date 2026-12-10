@@ -51,11 +51,74 @@ G' &= (-2 + 7, -1 - 4) = (5, -5) \\
 $$
 
 <!-- prettier-ignore -->
-> ![](./img/3-2-efg-translate.png){: width=""}
+> ![Translation of EFG](./img/3-2-efg-translate.png){: width="300"}
 >
-> **Figure ** 
+> **Figure 3.2.2** $\triangle EFG$ translated $7$ units right and $4$ units down.
 {: .figure}
-
 
 $\blacksquare$
 {: .qed}
+
+<!-- prettier-ignore-start -->
+### Example: Write the Rule
+{: .example-head}
+<!-- prettier-ignore-end -->
+
+What translation maps $\triangle STU$ to $\triangle S'T'U'$?
+
+<!-- prettier-ignore -->
+> ![STU to S'T'U'](./img/3-2-write-rule.png){: width="250"}
+>
+> **Figure 3.2.3** The translation of $\triangle STU$.
+{: .figure}
+
+**GRAPHICAL SOLUTION** Rather than deal with every point, focus on one. If we look at $S$ and it's image $S'$, we can determine the translation and then check the others to make sure it works. The coordinates for both are $S(-5,6)$ and $S'(-6,2)$.
+
+If you have it drawn, you can make vertical and horizontal lines to see how the point was moved.
+
+<!-- prettier-ignore -->
+> ![S to S'](./img/3-2-point-movement.png){: width=""}
+>
+> **Figure 3.2.4** Just the translation of $S$ to $S'$.
+{: .figure}
+
+In this case it moved left $1$ and down $4$. Both of those are in the negative directions, so the notation is $T_{(-1,-4)}$.
+
+**ARITHMETIC SOLUTION** Without a drawing, you can still get the transformation. We want the distance between the two coordinates, so we'll use subtraction _with absolute value_. Subtracting the $x$-values gives us ${\|-6-(-5)\| = 1}$ and the $y$-values yield ${\|2-6\|=4}$.
+
+With the distances done, now you can do the signs. We moved left and down, which are both negative, so our rule is $T_{(-1,-4)}$.
+
+$\blacksquare$
+{: .qed}
+
+## Transformation Composition
+
+Transformation composition means doing more than one transformations. The notation for this an open circle $\circ$.
+
+$$\begin{align}
+R_{y=1} \circ T_{(-2,5)}
+\end{align}$$
+
+The above just means reflect over the line $y=1$ and then translate that result left $2$ and up $5$.
+
+You can combine them in some cases, specifically when it's multiple translations. In that case, it's just an addition problem.
+
+$$\begin{align}
+T_{(1, -1)} \circ T_{(2, 2)} = T_{(3,1)}
+\end{align}$$
+
+In the $x$ direction, we move right $1$ and right again $2$, so $3$ total. Vertically, it's down $1$ and up $2$ which results in just moving up $1$.
+
+## Twice Reflected, Once Translated
+
+This last bit is an interesting relationship between reflections and translations. It turns out that if you reflect something twice, the result is just a translation. And the distance is moves it just twice the distance been the lines of reflection.
+
+<!-- prettier-ignore -->
+> ![Double reflection](./img/3-2-double-reflection.png){: width="500"}
+>
+> **Figure 3.2.5** Point $A$ reflected twice, which is just a translation twice the distance between the lines of reflections.
+{: .figure}
+
+So, if a figure is reflected over the line $y=2$ and then again over $y=7$, then the result is a translation up by $10$.
+
+If you want to check out this relationship, I made a tool on [GeoGebra you can check out here](https://www.geogebra.org/calculator/jfumxfpt){: target="_blank"}.
