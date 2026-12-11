@@ -491,6 +491,8 @@ footer .last-updated {
     padding: 1rem;
     background-color: var(--minima-border-color-01);
     border-radius: 1rem;
+    background-size: cover;
+	background-blend-mode: overlay;
 }
 
 .course-card h3 {
@@ -499,6 +501,30 @@ footer .last-updated {
 
 .course-card p:last-child {
     margin-bottom: 0;
+}
+
+#ap-calc.course-card {
+    background-image: url(/assets/img/course-cards/ap-calculus-ab.webp);
+}
+
+#ap-csa.course-card {
+    background-image: url(/assets/img/course-cards/ap-comp-sci-a.webp);
+}
+
+#geometry.course-card {
+    background-image: url(/assets/img/course-cards/geometry.webp);
+}
+
+#programming.course-card {
+    background-image: url(/assets/img/course-cards/intro-to-programming.webp);
+}
+
+#web-dev.course-card {
+    background-image: url(/assets/img/course-cards/intro-to-web-development.webp);
+}
+
+#prob-stats.course-card {
+    background-image: url(/assets/img/course-cards/probability-and-statistics.webp);
 }
 
 blockquote em {
