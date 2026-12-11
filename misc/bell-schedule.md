@@ -1,5 +1,5 @@
 ---
-title: "Bell Schedules 2025–2026"
+title: "Bell Schedules 2026–2027"
 layout: page
 ---
 
