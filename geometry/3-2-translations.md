@@ -95,23 +95,27 @@ $\blacksquare$
 
 Transformation composition means doing more than one transformations. The notation for this an open circle $\circ$.
 
-$$\begin{align}
+$$
+\begin{align}
 R_{y=1} \circ T_{(-2,5)}
-\end{align}$$
+\end{align}
+$$
 
 The above just means reflect over the line $y=1$ and then translate that result left $2$ and up $5$.
 
 You can combine them in some cases, specifically when it's multiple translations. In that case, it's just an addition problem.
 
-$$\begin{align}
+$$
+\begin{align}
 T_{(1, -1)} \circ T_{(2, 2)} = T_{(3,1)}
-\end{align}$$
+\end{align}
+$$
 
 In the $x$ direction, we move right $1$ and right again $2$, so $3$ total. Vertically, it's down $1$ and up $2$ which results in just moving up $1$.
 
-## Twice Reflected, Once Translated
+## Reflecting Over Parallel Lines
 
-This last bit is an interesting relationship between reflections and translations. It turns out that if you reflect something twice, the result is just a translation. And the distance is moves it just twice the distance been the lines of reflection.
+This last bit is an interesting relationship between reflections and translations. It turns out that if you reflect something twice, specifically over two parallel lines, the result is just a translation. And the distance it moves it twice the distance been the parallel lines.
 
 <!-- prettier-ignore -->
 > ![Double reflection](./img/3-2-double-reflection.png){: width="500"}
@@ -119,6 +123,12 @@ This last bit is an interesting relationship between reflections and translation
 > **Figure 3.2.5** Point $A$ reflected twice, which is just a translation twice the distance between the lines of reflections.
 {: .figure}
 
+<!-- prettier-ignore -->
+> ### Reflection of Parallel Lines
+>
+> A reflection over parallel lines is equivalent to a translation twice the distance between the lines.
+{: .definition}
+
 So, if a figure is reflected over the line $y=2$ and then again over $y=7$, then the result is a translation up by $10$.
 
-If you want to check out this relationship, I made a tool on [GeoGebra you can check out here](https://www.geogebra.org/calculator/jfumxfpt){: target="_blank"}.
+If you want to check out this relationship, I made a tool on [GeoGebra you can check out here](https://www.geogebra.org/calculator/jfumxfpt){: target="\_blank"}.
