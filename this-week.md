@@ -5,17 +5,17 @@ layout: this-week
 cal-h: '[**AP Calculus AB**](./ap-calculus/)<br>
     [<i class="fa-solid fa-file-lines"></i>](./ap-calculus/ap-calc-syllabus.html)
     [<i class="fa-solid fa-clock-rotate-left"></i>](./ap-calculus/)'
-cal-1: "**M**{: .day}[3.2 Mean Value Theorem](./ap-calculus/3-2-rolles-theorem-and-the-mean-value-theorem.html)"
+cal-1: "**M**{: .day}[3.2 Rolle's Theorem and the Mean Value Theorem](./ap-calculus/3-2-rolles-theorem-and-the-mean-value-theorem.html)"
 cal-2: "**W**{: .day}3.2 Review"
-cal-3: "**F**{: .day}[3.3](./ap-calculus/3-3-the-first-derivative-test.html)"
+cal-3: "**F**{: .day}[3.3 Increasing and Decreasing Functions and the First Derivative Test](./ap-calculus/3-3-the-first-derivative-test.html)"
 cal-x: "Jan. 6"
 
 csa-h: '[**AP Comp Sci A**](./ap-comp-sci-a/)<br>
     [<i class="fa-solid fa-file-lines"></i>](./ap-comp-sci-a/ap-csa-syllabus.html)
     [<i class="fa-solid fa-clock-rotate-left"></i>](./ap-comp-sci-a/)
     [<i class="fa-solid fa-globe"></i>](https://runestone.academy/ns/books/published/manvillehighschool_csawesome2_2627/csawesome2.html){: target="_blank"}'
-csa-1: "**T**{: .day}"
-csa-2: "**R**{: .day}"
+csa-1: "**T**{: .day}[3.1 Abstraction and Program Design](./ap-comp-sci-a/3-1-abstraction-and-program-design.html) and [3.2 Impact of Program Design](./ap-comp-sci-a/3-2-impact-of-program-design.html)"
+csa-2: "**R**{: .day}[3.3 Anatomy of a Java Class](./ap-comp-sci-a/3-3-anatomy-of-a-java-class.html)"
 csa-3: ""
 csa-x: "Jan. 7"
 
@@ -23,8 +23,8 @@ geo-h: '[**Geometry**](./geometry/)<br>
     [<i class="fa-solid fa-file-lines"></i>](./geometry/geometry-syllabus.html)
     [<i class="fa-solid fa-clock-rotate-left"></i>](./geometry/)
     [<i class="fa-solid fa-globe"></i>](https://login.classlink.com/my/manville){: target="_blank"}'
-geo-1: "**T**{: .day}"
-geo-2: "**R**{: .day}"
+geo-1: "**T**{: .day}[3.3 Rotations](./geometry/3-3-rotations.html)"
+geo-2: "**R**{: .day}3.3 Review"
 geo-3: ""
 geo-x: "Jan. 7"
 
