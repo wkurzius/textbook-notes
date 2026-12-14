@@ -2,7 +2,7 @@
 title: 3.2 Rolle's Theorem and the Mean Value Theorem
 layout: page
 course: AP Calc
-last-updated: 2025-12-16 09:33:07
+last-updated: 2026-12-14 08:50:56
 prev-link: "./3-1-extrema-on-an-interval.html"
 next-link: "./3-3-the-first-derivative-test.html"
 ---
@@ -50,16 +50,18 @@ In other words, if you draw a secant line from the point on the curve at the beg
 
 The Mean Value Theorem is an important underlying concept for both problem solving and proving other theorems. With that said, check out the [Cram Sheet](../pdfs/ap-calc-cram-sheet.pdf) I shameless stole from someone else.
 
-> ## Example 1
->
-> For $f(x) = 5 - \frac{4}{x}$, find all values of $c$ in the interval $(1,4)$ where
->
-> $$\begin{align}
-> f'(c) &= \frac{f(4)-f(1)}{4-1}
-> \end{align}$$
-{: .example}
+<!-- prettier-ignore-start -->
+### Example 
+{: .example-head}
+<!-- prettier-ignore-end -->
 
-In other words, find all the points in that interval that satisfy the Mean Value Theorem. That means we need the average rate of change over that interval.
+For $f(x) = 5 - \frac{4}{x}$, find all values of $c$ in the interval $(1,4)$ where
+
+$$\begin{align}
+f'(c) &= \frac{f(4)-f(1)}{4-1}
+\end{align}$$
+
+**SOLUTION** In other words, find all the points in that interval that satisfy the Mean Value Theorem. That means we need the average rate of change over that interval.
 
 $$\begin{align}
 \frac{f(4)-f(1)}{4-1} &= \frac{4-1}{4-1} \\
@@ -84,17 +86,19 @@ x &= \pm 2
 
 Only one of those falls within our interval, so one point satisfies and that is when $x=2$.
 
-■
+$\blacksquare$
 {: .qed}
 
-> ## Example 2
->
-> Two stationary police cars, both equipped with radar, are 5 miles apart on a highway. As a truck passes the first patrol car, its speed is clocked at 55 miles per hour. Four minutes later, the truck passes the second patrol car and its speed is clocked at 50 miles per hour.
->
-> Did the truck exceed the speed limit of 55 miles per hour at some time during the 4 minutes?
-{: .example}
+<!-- prettier-ignore-start -->
+### Example 2
+{: .example-head}
+<!-- prettier-ignore-end -->
 
-Without doing anything calculus related, we can get the truck's average speed over that interval. It traveled 5 miles in 4 minutes, so
+Two stationary police cars, both equipped with radar, are 5 miles apart on a highway. As a truck passes the first patrol car, its speed is clocked at 55 miles per hour. Four minutes later, the truck passes the second patrol car and its speed is clocked at 50 miles per hour.
+
+Did the truck exceed the speed limit of 55 miles per hour at some time during the 4 minutes?
+
+**SOLUTION** Without doing anything calculus related, we can get the truck's average speed over that interval. It traveled 5 miles in 4 minutes, so
 
 $$\begin{align}
 \frac{\units[5]{mi}}{\units[4]{min}} \cdot \frac{\units[60]{min}}{\units[1]{hr}} =
