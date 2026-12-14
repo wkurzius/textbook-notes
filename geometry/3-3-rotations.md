@@ -11,7 +11,7 @@ next-link: ./3-4-classification-of-rigid-motions.html
 
 ## Assignment
 
-- Option 1: **p127**{: .envision-hw-blue} 11--19, 22--30 (18 problems, [PDF link](./pdf/aga_gm_0303_pps.pdf){: target="_blank"})
+- Option 1: **p127**{: .envision-hw-blue} 11--12, 14, 16--22, 25--26, 28--29 (14 problems, [PDF link](./pdf/aga_gm_0303_pps.pdf){: target="_blank"})
 - Option 2: **IXL**{: .ixl} (SmartScore ≥70 on each)
   - [Rotate polygons about a point](https://www.ixl.com/math/geometry/rotate-polygons-about-a-point){: target="_blank"}
   - [Rotations: graph the image](https://www.ixl.com/math/geometry/rotations-graph-the-image){: target="_blank"}
