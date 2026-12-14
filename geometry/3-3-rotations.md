@@ -19,4 +19,13 @@ next-link: ./3-4-classification-of-rigid-motions.html
 
 ---
 
-Our last rigid transformation is **rotations**, when a point or figure is spun around a point by a number of degrees. The last part of that is key: you need a point and you need an angle measure. You can see what happens how the result changes by messing with this tool on GeoGebra.
+Our last rigid transformation is **rotation**, which is when a point or figure is spun around a point by a number of degrees. The last part of that is key: you need a point and you need an angle measure. You can see what happens how the result changes by messing with this tool on GeoGebra.
+
+<iframe src="https://www.geogebra.org/calculator/phcgxj4w?embed" width="800" height="600" allowfullscreen style="border: 1px solid #e4e4e4;border-radius: 4px;" frameborder="0"></iframe>
+
+Along with needing the degree and the point, the other thing worth noting is that the distances are congruent. So ${\overline{AP}\cong\overline{A'P}}$.
+
+## 90° Origin Rotations
+
+Rotations of arbitrary degrees are [difficult to compute](https://en.wikipedia.org/wiki/Rotation_%28mathematics%29#Two_dimensions){: target="_blank"}, and even then still use the origin as the point of rotation. Here, we are going to stick with $90^\circ$ rotations only.
+
