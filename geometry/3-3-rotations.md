@@ -18,3 +18,5 @@ next-link: ./3-4-classification-of-rigid-motions.html
   - [Rotations: find the coordinates](https://www.ixl.com/math/geometry/rotations-find-the-coordinates){: target="_blank"}
 
 ---
+
+Our last rigid transformation is **rotations**, when a point or figure is spun around a point by a number of degrees. The last part of that is key: you need a point and you need an angle measure. You can see what happens how the result changes by messing with this tool on GeoGebra.
