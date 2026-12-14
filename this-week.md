@@ -1,31 +1,31 @@
 ---
-title: "This Week (Dec. 7–11)"
+title: "This Week (Dec. 14–18)"
 layout: this-week
 
 cal-h: '[**AP Calculus AB**](./ap-calculus/)<br>
     [<i class="fa-solid fa-file-lines"></i>](./ap-calculus/ap-calc-syllabus.html)
     [<i class="fa-solid fa-clock-rotate-left"></i>](./ap-calculus/)'
-cal-1: "**T**{: .day}Quiz (2.5–2.7, 3.7, 7.7)"
-cal-2: "**R**{: .day}[3.1 Extrema on an Interval](./ap-calculus/3-1-extrema-on-an-interval.html)"
-cal-3: ""
+cal-1: "**M**{: .day}[3.2 Mean Value Theorem](./ap-calculus/3-2-rolles-theorem-and-the-mean-value-theorem.html)"
+cal-2: "**W**{: .day}3.2 Review"
+cal-3: "**F**{: .day}[3.3](./ap-calculus/3-3-the-first-derivative-test.html)"
 cal-x: "Jan. 6"
 
 csa-h: '[**AP Comp Sci A**](./ap-comp-sci-a/)<br>
     [<i class="fa-solid fa-file-lines"></i>](./ap-comp-sci-a/ap-csa-syllabus.html)
     [<i class="fa-solid fa-clock-rotate-left"></i>](./ap-comp-sci-a/)
     [<i class="fa-solid fa-globe"></i>](https://runestone.academy/ns/books/published/manvillehighschool_csawesome2_2627/csawesome2.html){: target="_blank"}'
-csa-1: "**M**{: .day}[2.12 Informal Runtime Analysis of Loops](./ap-comp-sci-a/2-12-informal-runtime-analysis-of-loops.html)"
-csa-2: "**W**{: .day}Progress Check/Review"
-csa-3: "**F**{: .day}Quiz (2.7–2.12)"
+csa-1: "**T**{: .day}"
+csa-2: "**R**{: .day}"
+csa-3: ""
 csa-x: "Jan. 7"
 
 geo-h: '[**Geometry**](./geometry/)<br>
     [<i class="fa-solid fa-file-lines"></i>](./geometry/geometry-syllabus.html)
     [<i class="fa-solid fa-clock-rotate-left"></i>](./geometry/)
     [<i class="fa-solid fa-globe"></i>](https://login.classlink.com/my/manville){: target="_blank"}'
-geo-1: "**M**{: .day}Review"
-geo-2: "**W**{: .day}Quiz (2.3, 2.4, 3.1)"
-geo-3: "**F**{: .day}[3.2 Translations](./geometry/3-2-translations.html)"
+geo-1: "**T**{: .day}"
+geo-2: "**R**{: .day}"
+geo-3: ""
 geo-x: "Jan. 7"
 
 pro-h: '**Intro to Programming**<br>
@@ -40,9 +40,9 @@ sta-h: '[**Prob. & Stats**](./prob-and-stats/)<br>
     [<i class="fa-solid fa-file-lines"></i>](./prob-and-stats/prob-and-stats-syllabus.html)
     [<i class="fa-solid fa-clock-rotate-left"></i>](./prob-and-stats/)
     [<i class="fa-solid fa-globe"></i>](https://openstax.org/books/statistics/pages/1-introduction){: target="_blank"}'
-sta-1: "**T**{: .day}Quiz (4.1, 4.2, 5.1, 5.2)"
-sta-2: "**R**{: .day}[6.1 The Standard Normal Distribution](./prob-and-stats/6-1-the-standard-normal-distribution.html)"
-sta-3: ""
+sta-1: "**M**{: .day}[6.1 The Standard Normal Distribution](./prob-and-stats/6-1-the-standard-normal-distribution.html)"
+sta-2: "**W**{: .day}[6.2 Using the Normal Distribution](./prob-and-stats/6-2-using-the-normal-distribution.html)"
+sta-3: "**F**{: .day}6.2 Review"
 sta-x: "Jan. 6"
 ---
 
