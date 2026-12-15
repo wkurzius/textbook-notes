@@ -113,7 +113,7 @@ $$
 
 In the $x$ direction, we move right $1$ and right again $2$, so $3$ total. Vertically, it's down $1$ and up $2$ which results in just moving up $1$.
 
-## Reflecting Over Parallel Lines
+## Reflecting over Parallel Lines
 
 This last bit is an interesting relationship between reflections and translations. It turns out that if you reflect something twice, specifically over two parallel lines, the result is just a translation. And the distance it moves it twice the distance been the parallel lines.
 
@@ -124,9 +124,9 @@ This last bit is an interesting relationship between reflections and translation
 {: .figure}
 
 <!-- prettier-ignore -->
-> ### Reflection of Parallel Lines
+> ### Reflection over Parallel Lines
 >
-> A reflection over parallel lines is equivalent to a translation twice the distance between the lines.
+> A reflection over parallel lines is equivalent to a perpendicular translation twice the distance between the lines.
 {: .definition}
 
 So, if a figure is reflected over the line $y=2$ and then again over $y=7$, then the result is a translation up by $10$.
