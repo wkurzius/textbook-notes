@@ -24,7 +24,7 @@ Now that we have a handle on the normal distributions and _z_-scores, we can mov
 
 With a normal distribution, determining the area is much more complicated. So complicated in fact, that tables are used to look up the areas.
 
-Open this PDF in a new tab: [Standard Normal Probabilities](../pdfs/standard-normal-probabilities.pdf). You'll notice a picture of a normal distribution with a shaded area and a lot of numbers underneath it.
+Open this PDF in a new tab: [Standard Normal Probabilities](../pdfs/standard-normal-probabilities.pdf){: target="_blank"}. You'll notice a picture of a normal distribution with a shaded area and a lot of numbers underneath it.
 
 > ![z score table partial](./img/6-2-z-score-table-partial.png)
 >
@@ -35,7 +35,7 @@ The first column is where you start. Look at your z-score and find the row that 
 
 ## Above and Between
 
-The table only gives you what portion falls below that _z_-score. Since the total area under the curve is 1, subtraction will give you what's above that score. A _z_score of −0.85 yields 0.19766, meaning 0.80234, or about 80%, of the data lies above that score.
+The table only gives you what portion falls below that _z_-score. Since the total area under the curve is 1, subtraction will give you what's above that score. A _z_-score of −0.85 yields 0.19766, meaning 0.80234, or about 80%, of the data lies above that score.
 
 If you need to find the proportion between two _z_-scores, you will need to look up both values on the table, but subtract the smaller one from the larger.
 
