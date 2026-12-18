@@ -20,4 +20,4 @@ next-link: ./3-5-symmetry.html
 
 ---
 
-A rigid motion is any kind of transformation where the original figure's lengths and angle measures are preserved. So far we've looked at the three basic ones: translations, reflections, and rotations. You can combine these to make more complex motions, but in most cases they can be simplified. Like a translations and a rotation 
+A rigid motion is any kind of transformation where the original figure's lengths and angle measures are preserved. So far we've looked at the three basic ones: translations, reflections, and rotations. You can combine these to make more complex motions, but in most cases they can be simplified. Like a translations and a rotation is really just a rotation around a different point, or reflecting over parallel lines is a just translation.
