@@ -1,31 +1,31 @@
 ---
-title: "This Week (Dec. 14–18)"
+title: "This Week (Dec. 21–23)"
 layout: this-week
 
 cal-h: '[**AP Calculus AB**](./ap-calculus/)<br>
     [<i class="fa-solid fa-file-lines"></i>](./ap-calculus/ap-calc-syllabus.html)
     [<i class="fa-solid fa-clock-rotate-left"></i>](./ap-calculus/)'
-cal-1: "**M**{: .day}[3.2 Rolle's Theorem and the Mean Value Theorem](./ap-calculus/3-2-rolles-theorem-and-the-mean-value-theorem.html)"
-cal-2: "**W**{: .day}3.2 Review"
-cal-3: "**F**{: .day}[3.3 Increasing and Decreasing Functions and the First Derivative Test](./ap-calculus/3-3-the-first-derivative-test.html)"
+cal-1: "**T**{: .day}[3.3 Review](./ap-calculus/3-3-the-first-derivative-test.html)"
+cal-2: "**R**{: .day}Winter Break"
+cal-3: ""
 cal-x: "Jan. 6"
 
 csa-h: '[**AP Comp Sci A**](./ap-comp-sci-a/)<br>
     [<i class="fa-solid fa-file-lines"></i>](./ap-comp-sci-a/ap-csa-syllabus.html)
     [<i class="fa-solid fa-clock-rotate-left"></i>](./ap-comp-sci-a/)
     [<i class="fa-solid fa-globe"></i>](https://runestone.academy/ns/books/published/manvillehighschool_csawesome2_2627/csawesome2.html){: target="_blank"}'
-csa-1: "**T**{: .day}[3.1 Abstraction and Program Design](./ap-comp-sci-a/3-1-abstraction-and-program-design.html) and [3.2 Impact of Program Design](./ap-comp-sci-a/3-2-impact-of-program-design.html)"
-csa-2: "**R**{: .day}[3.3 Anatomy of a Java Class](./ap-comp-sci-a/3-3-anatomy-of-a-java-class.html)"
-csa-3: ""
+csa-1: "**M**{: .day}[3.4 Writing Constructors](./ap-comp-sci-a/3-4-writing-constructors.html)"
+csa-2: "**W**{: .day}Review/Progress Check"
+csa-3: "**F**{: .day}Winter Break"
 csa-x: "Jan. 7"
 
 geo-h: '[**Geometry**](./geometry/)<br>
     [<i class="fa-solid fa-file-lines"></i>](./geometry/geometry-syllabus.html)
     [<i class="fa-solid fa-clock-rotate-left"></i>](./geometry/)
     [<i class="fa-solid fa-globe"></i>](https://login.classlink.com/my/manville){: target="_blank"}'
-geo-1: "**T**{: .day}[3.3 Rotations](./geometry/3-3-rotations.html)"
-geo-2: "**R**{: .day}3.3 Review"
-geo-3: ""
+geo-1: "**M**{: .day}[3.4 Classification of Rigid Motions](./geometry/3-4-classification-of-rigid-motions.html)"
+geo-2: "**W**{: .day}Review"
+geo-3: "**F**{: .day}Winter Break"
 geo-x: "Jan. 7"
 
 pro-h: '**Intro to Programming**<br>
@@ -40,9 +40,9 @@ sta-h: '[**Prob. & Stats**](./prob-and-stats/)<br>
     [<i class="fa-solid fa-file-lines"></i>](./prob-and-stats/prob-and-stats-syllabus.html)
     [<i class="fa-solid fa-clock-rotate-left"></i>](./prob-and-stats/)
     [<i class="fa-solid fa-globe"></i>](https://openstax.org/books/statistics/pages/1-introduction){: target="_blank"}'
-sta-1: "**M**{: .day}[6.1 The Standard Normal Distribution](./prob-and-stats/6-1-the-standard-normal-distribution.html)"
-sta-2: "**W**{: .day}[6.2 Using the Normal Distribution](./prob-and-stats/6-2-using-the-normal-distribution.html)"
-sta-3: "**F**{: .day}6.2 Review"
+sta-1: "**T**{: .day}6 Review"
+sta-2: "**R**{: .day}Winter Break"
+sta-3: ""
 sta-x: "Jan. 6"
 ---
 
